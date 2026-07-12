@@ -1,0 +1,7 @@
+# Filesystem node — a directory, as a Protocol Buffers text message (per ledvar.proto).
+# The same node as node-dir.json/.yaml/.xml. identity_key d3764b24… , content_hash a7309373…
+path: "etc"
+path: "ssh"
+content { key: "type"  value { item: "directory" } }
+content { key: "mode"  value { item: "0755" } }
+content { key: "owner" value { item: "root" } }

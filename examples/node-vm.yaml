@@ -1,0 +1,17 @@
+# Virtual-machine node. The same node as node-vm.json/.xml/.textproto.
+# identity_key d72ab71e… , content_hash d3922e9e… (see CONFORMANCE.md).
+# cloud_tag is content (a change is drift); description is a label (never hashed).
+path:
+  - vms
+  - i-0abc123
+content:
+  cpu:
+    - "4"
+  mem_gb:
+    - "16"
+  disk_gb:
+    - "100"
+  cloud_tag:
+    - prod-api
+labels:
+  description: provisioned for the Q3 migration

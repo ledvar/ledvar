@@ -1,0 +1,16 @@
+# Filesystem node — a file (child of the etc/ssh directory node, showing the tree).
+# The same node as node-file.json/.xml/.textproto.
+# identity_key e47d6f88… , content_hash 8f15398b… (see CONFORMANCE.md).
+path:
+  - etc
+  - ssh
+  - sshd_config
+content:
+  mode:
+    - "0600"
+  owner:
+    - root
+  group:
+    - root
+labels:
+  description: "SSH daemon config — must stay 0600 root:root"

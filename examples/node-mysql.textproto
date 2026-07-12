@@ -1,0 +1,10 @@
+# Database (MySQL) node, as a Protocol Buffers text message (per ledvar.proto).
+# The same node as node-mysql.json/.yaml/.xml. identity_key 8e303e0e… , content_hash 29619048…
+# A binary protobuf encoding hashes identically too — hashing is over the canonical form (SPEC.md 6).
+path: "mydb"
+path: "user:app"
+content { key: "grants" value { item: "SELECT" item: "INSERT" } }
+content { key: "risk"   value { item: "Medium" } }
+labels  { key: "component" value: "mysql" }
+labels  { key: "env"       value: "prod" }
+refs    { relation: "configures" target: "mydb/config:max_connections" }

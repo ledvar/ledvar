@@ -1,0 +1,22 @@
+# A Bitcoin transaction — nothing to do with infrastructure. If you can write it as a tree,
+# Ledvar hashes it the same way as anything else. The same node as node-btc.json/.xml/.textproto.
+# identity_key 49a22f9c… , content_hash 153bce97… (see CONFORMANCE.md).
+# Note: `outputs` is a set of two addresses written here in a different order than the canonical
+# one — the hash is order-independent, so it still matches.
+path:
+  - tx
+  - "3a1f9c0d7e2b48a6f5c1029384756abdfe0011223344556677889900aabbccdd"
+content:
+  amount_btc:
+    - "0.5"
+  block_height:
+    - "840000"
+  fee_btc:
+    - "0.00012"
+  inputs:
+    - bc1qsender0exampleaddr
+  outputs:
+    - bc1qrecipient0exampleaddr
+    - bc1qchange0exampleaddr
+labels:
+  description: "fictitious transaction — example only"

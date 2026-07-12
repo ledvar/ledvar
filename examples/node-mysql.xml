@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Database (MySQL) node. The same node as node-mysql.json/.yaml/.textproto.
+     identity_key 8e303e0e… , content_hash 29619048… (see CONFORMANCE.md).
+     No JSON is embedded; to hash, read into the model and build the canonical form (SPEC.md 6). -->
+<node>
+  <path>
+    <segment>mydb</segment>
+    <segment>user:app</segment>
+  </path>
+  <content>
+    <attribute name="grants">
+      <value>SELECT</value>
+      <value>INSERT</value>
+    </attribute>
+    <attribute name="risk">
+      <value>Medium</value>
+    </attribute>
+  </content>
+  <labels>
+    <label key="component">mysql</label>
+    <label key="env">prod</label>
+  </labels>
+  <refs>
+    <ref relation="configures" target="mydb/config:max_connections"/>
+  </refs>
+</node>

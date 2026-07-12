@@ -1,0 +1,9 @@
+# Filesystem node — a file, as a Protocol Buffers text message (per ledvar.proto).
+# The same node as node-file.json/.yaml/.xml. identity_key e47d6f88… , content_hash 8f15398b…
+path: "etc"
+path: "ssh"
+path: "sshd_config"
+content { key: "mode"  value { item: "0600" } }
+content { key: "owner" value { item: "root" } }
+content { key: "group" value { item: "root" } }
+labels  { key: "description" value: "SSH daemon config — must stay 0600 root:root" }

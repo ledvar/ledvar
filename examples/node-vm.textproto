@@ -1,0 +1,9 @@
+# Virtual-machine node, as a Protocol Buffers text message (per ledvar.proto).
+# The same node as node-vm.json/.yaml/.xml. identity_key d72ab71e… , content_hash d3922e9e…
+path: "vms"
+path: "i-0abc123"
+content { key: "cpu"       value { item: "4" } }
+content { key: "mem_gb"    value { item: "16" } }
+content { key: "disk_gb"   value { item: "100" } }
+content { key: "cloud_tag" value { item: "prod-api" } }
+labels  { key: "description" value: "provisioned for the Q3 migration" }

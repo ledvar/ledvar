@@ -1,0 +1,11 @@
+# A Bitcoin transaction, as a Protocol Buffers text message (per ledvar.proto).
+# Completely outside infrastructure. The same node as node-btc.json/.yaml/.xml.
+# identity_key 49a22f9c… , content_hash 153bce97…
+path: "tx"
+path: "3a1f9c0d7e2b48a6f5c1029384756abdfe0011223344556677889900aabbccdd"
+content { key: "amount_btc"   value { item: "0.5" } }
+content { key: "block_height" value { item: "840000" } }
+content { key: "fee_btc"      value { item: "0.00012" } }
+content { key: "inputs"       value { item: "bc1qsender0exampleaddr" } }
+content { key: "outputs"      value { item: "bc1qrecipient0exampleaddr" item: "bc1qchange0exampleaddr" } }
+labels  { key: "description" value: "fictitious transaction — example only" }

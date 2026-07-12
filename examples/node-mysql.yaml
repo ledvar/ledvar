@@ -1,0 +1,17 @@
+# Database (MySQL) node. The same node as node-mysql.json/.xml/.textproto.
+# identity_key 8e303e0e… , content_hash 29619048… (see CONFORMANCE.md) — identical in every format.
+path:
+  - mydb
+  - "user:app"
+content:
+  grants:
+    - SELECT
+    - INSERT
+  risk:
+    - Medium
+labels:
+  component: mysql
+  env: prod
+refs:
+  - relation: configures
+    target: mydb/config:max_connections

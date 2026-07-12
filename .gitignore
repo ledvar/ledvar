@@ -1,0 +1,7 @@
+# Portuguese review mirrors — validation aid only, never published.
+*-ptbr.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp

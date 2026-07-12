@@ -1,0 +1,12 @@
+# Filesystem node — a directory. The same node as node-dir.json/.xml/.textproto.
+# identity_key d3764b24… , content_hash a7309373… (see CONFORMANCE.md).
+path:
+  - etc
+  - ssh
+content:
+  type:
+    - directory
+  mode:
+    - "0755"
+  owner:
+    - root

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Filesystem node — a file. The same node as node-file.json/.yaml/.textproto.
+     identity_key e47d6f88… , content_hash 8f15398b… (see CONFORMANCE.md). -->
+<node>
+  <path>
+    <segment>etc</segment>
+    <segment>ssh</segment>
+    <segment>sshd_config</segment>
+  </path>
+  <content>
+    <attribute name="mode">
+      <value>0600</value>
+    </attribute>
+    <attribute name="owner">
+      <value>root</value>
+    </attribute>
+    <attribute name="group">
+      <value>root</value>
+    </attribute>
+  </content>
+  <labels>
+    <label key="description">SSH daemon config — must stay 0600 root:root</label>
+  </labels>
+</node>

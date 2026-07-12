@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Filesystem node — a directory. The same node as node-dir.json/.yaml/.textproto.
+     identity_key d3764b24… , content_hash a7309373… (see CONFORMANCE.md). -->
+<node>
+  <path>
+    <segment>etc</segment>
+    <segment>ssh</segment>
+  </path>
+  <content>
+    <attribute name="type">
+      <value>directory</value>
+    </attribute>
+    <attribute name="mode">
+      <value>0755</value>
+    </attribute>
+    <attribute name="owner">
+      <value>root</value>
+    </attribute>
+  </content>
+</node>
