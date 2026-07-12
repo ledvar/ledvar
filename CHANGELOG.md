@@ -9,7 +9,7 @@ begins a new hash universe. While MAJOR is `0`, a **MINOR** bump MAY change the 
 therefore hashes) and a **PATCH** MUST NOT; from MAJOR ≥ 1 onward, MINOR and PATCH never change a hash
 (see [`SPEC.md` §10](SPEC.md)).
 
-## [0.1.0] — 2026-07-10
+## [0.1.0] — 2026-07-12
 
 Initial public draft of the Ledvar protocol (**MAJOR 0**).
 
